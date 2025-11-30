@@ -1,0 +1,9 @@
+---
+title: "Inject-code Example"
+---
+
+## Heading
+
+{{< inject-code src="src/c/ch01/main.c" tag="init_socket" >}}
+
+
